@@ -1,0 +1,8 @@
+{
+  "name": "Vescio Growth OS",
+  "description": "Vescio Growth OS — human-led, AI-operated marketing and sales operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
