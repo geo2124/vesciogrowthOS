@@ -5,7 +5,7 @@ A static, front-end-only interface with realistic mock data and stateful client-
 
 ## Design direction
 ### Movement
-Quiet enterprise command interface: the precision of a modern operational console softened with editorial spacing, typographic hierarchy, and a restrained premium SaaS finish.
+Compact enterprise software workspace: a crisp operations console with familiar product navigation, a restrained premium SaaS finish, and the Vescio logo scaled as a balanced sidebar lockup.
 
 ### Core principles
 1. **Operational clarity:** surface the next decision or risk before adding decorative detail.
@@ -17,7 +17,7 @@ Quiet enterprise command interface: the precision of a modern operational consol
 Use provisional ink/navy, warm near-white, and cool gray as the trustworthy enterprise foundation; a crisp teal accent drawn from the supplied logo signals action and AI confidence, while amber and red are reserved for warnings. Brand accent tokens remain centralized so the provided logo can guide final colors.
 
 ### Layout paradigm
-A persistent left rail establishes the operating system; the main workspace is a broad, editorial canvas with an explicit brand switcher, compact KPI strip, and task-oriented modules. Detail panels and focused workspaces take precedence over a wall of same-sized cards. The field portal collapses chrome into a phone-sized, touch-first flow.
+A compact, structured left rail groups the workspace selector, operating views, and management controls. The main canvas uses slightly reduced spacing and scale to reveal more executive context at once while retaining readable type, an explicit brand switcher, KPI strip, and task-oriented modules. The field portal collapses chrome into a phone-sized, touch-first flow.
 
 ### Signature elements
 - Slim brand switcher with colored vertical-line indicators for Vescio AI and Vescio Sports.
@@ -40,7 +40,7 @@ Use a neutral, high-legibility system sans-serif stack, with restrained size con
 Headlines are outcome-oriented, labels are factual, and CTAs name the decision. Examples: “Your growth system, in motion.” and “Two leads need a human touch today.”
 
 ### Wordmark and logo
-Use the supplied Vescio AI wordmark from `public/assets/images/vescio-logo-cropped.webp` in a reusable cropped sidebar lockup on a dark surface; add a small Growth OS descriptor beneath it. Keep brand accents centralized so they can be refined later.
+Use the supplied Vescio AI wordmark from `public/assets/images/vescio-logo-cropped.webp` in a reusable 174×42-pixel sidebar lockup on a dark surface. Keep the mark visually proportional to navigation and use a separate compact workspace selector beneath it.
 
 ### Signature brand color
 Vescio teal, sampled visually from the supplied logo (implemented as the centralized teal accent token).
