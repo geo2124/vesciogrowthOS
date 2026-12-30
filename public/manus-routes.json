@@ -1,0 +1,10 @@
+{
+  "routes": [
+    { "path": "/", "title": "Executive Command Center" },
+    { "path": "/approvals", "title": "Executive Approval Queue" },
+    { "path": "/team", "title": "AI Department Roster" },
+    { "path": "/campaigns", "title": "Brand Brains & Campaign Studio" },
+    { "path": "/crm", "title": "B2B CRM & Pipeline" },
+    { "path": "/field", "title": "Salesman Field Portal" }
+  ]
+}
